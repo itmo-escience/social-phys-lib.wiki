@@ -1,0 +1,4 @@
+The pedestrian locomotion component of the model is based on the Social Force algorithm presented by Dirk Helbing.  This model is described as a sum of all environmental effects to each pedestrian. For the implementation of model the toolkit was developed. It has been used a number of classes that were used in the RVO pedestrian model (http://gamma.cs.unc.edu/RVO2 - copyrights have been retained). Some of them have been supplemented by the methods and fields necessary for our model.
+References
+
+[1]	D. Helbing and P. Molnar, “Social force model for pedestrian dynamics,” Phys. Rev. E, vol. 51, no. 5, p. 4282, 1995.
